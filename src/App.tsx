@@ -49,7 +49,7 @@ export default function App() {
         </div>
 
         <div className="hidden md:block text-[15px] font-semibold tracking-wide">
-          +1 (555) 987-6543
+          +234 916 280 2034
         </div>
       </motion.nav>
 
