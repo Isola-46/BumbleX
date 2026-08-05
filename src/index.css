@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(
+      circle at 62% 49%,
+      #FFC107 0%,
+      #E8A400 8%,
+      #A66A00 15%,
+      rgba(74, 46, 0, 0.45) 22%,
+      rgba(0, 0, 0, 0) 32%
+    ),
+    #000;
+}

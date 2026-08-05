@@ -1,0 +1,6 @@
+{
+  "name": "BumbleX",
+  "description": "A high-performance hero section for a drone company featuring bold typography and entrance animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
